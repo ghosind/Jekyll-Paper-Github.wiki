@@ -1,14 +1,8 @@
-# 关于Jekyll Paper
+# 关于Jekyll Paper for Github
 
 Jekyll Paper是一个依照纸质书籍排版设计的Jekyll主题，它旨在于帮助你以最方便最快捷的方式创建自己的博客。Jekyll Paper的设计风格以简洁为主，仿照书本的排版设计，使读者能专注于文章的阅读。
 
-# Jekyll Paper与Jekyll Paper for Github
-
-Jekyll Paper项目已正式划分为Jekyll Paper与Jekyll Paper for Github。
-
-Jekyll Paper for Github是专门为Github Pages打造的，它只采用了Github Pages环境允许的依赖包，能完美运行于Github Pages之上。
-
-Jekyll Paper是在Jekyll Paper for Github的基础上，加入了更多的特性，但它需要独立的服务器而无法在Github Pages上运行。
+Jekyll Paper for Github是Jekyll Paper的子项目，它专为Github Pages设计，只包含了Github Pages环境支持的插件，可完美运行于Github Pages上。
 
 # 特色
 
@@ -19,7 +13,8 @@ Jekyll Paper是在Jekyll Paper for Github的基础上，加入了更多的特性
 - 自定义404页面
 - 目录显示
 - SASS
-- 多语言支持（现支持中英文）
+- 可配置菜单栏
+- 多语言支持
 
 # 如何使用
 
@@ -33,6 +28,28 @@ Jekyll Paper for Github的使用方法十分简单，只需要简单的几步即
 # 发布新的文章
 
 在拥有一个Jekyll博客后，随时可以发布新的文章以及进行修改、删除等操作。发布新的文章只需要进入`_posts`文件夹，以类似于`2018-03-21-xxx.md`的命名风格创建一个新的文件即可。文章内容需要使用Markdown进行编写，且在头部需要设置部分信息，具体可参考`_posts`文件夹中现有文件或参考Wiki中其它文档。
+
+# 设置导航栏
+
+你可以在`_data/menus.yml`文件中增加或修改导航栏内容，导航栏每个链接配置需要包括名称与URL，具体配置可参照下方。
+
+## 导航栏配置示例
+
+```yml
+- title: "Index"
+  url:   ""
+
+- title: "About"
+  url:   "about"
+```
+
+# 支持的语言列表
+
+- 简体中文
+- 繁體中文
+- English (英语)
+- Español (西班牙语)
+- Français (法语)
 
 # 参与项目
 
